@@ -1,0 +1,49 @@
+import random
+
+
+#do now:
+
+
+#for x in range(5):
+  #  print(x)
+
+
+#while True:
+    #print('jije man on top')
+
+
+
+  #selection
+
+
+
+
+#x = int(input(' take a guess at my number\n'))
+
+#if x == 68:
+   # print('x is larger than siiix seven')
+#elif x == 0:
+   # print(' u butt head')
+#elif x == 67:
+    #print('ooh yeah')
+#else:
+   # print('67')
+
+
+
+
+
+
+while True:
+    x = int(input('take a guess at my number\n'))
+
+    match x:
+        case 68:
+            print('thats larger than siiix seven\n')
+        case 0:
+            print('nerd, no one puts 0, dont try to be smart\n')
+        case 67:
+            print('hell yeah! you guessed my number\n')
+        case _:
+            print(random.choice(['ooh not quite!\n','almost  :)\n','nearly :P\n']))
+
